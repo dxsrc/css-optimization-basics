@@ -61,19 +61,19 @@ C> _Example: Random, now minified (one-liner) CSS snippet._
 
 As mentioned at the beginning of this book, we benefit from automating our work. As this optimization step is ugly to perform manually, we have a case here that should be and that is almost _always_ automated.
 
-T> For both character and code optimization there are several web-based tools and scripts, for example:
-T>
-T> * [minifier.org](https://www.minifier.org/) based on Matthias Mullie’s [Minify](https://github.com/matthiasmullie/minify)
-T> * [YUI CSS Compressor](https://web.archive.org/web/20210922145733/https://hell.meiert.org/aux/compress/css/gui/) based on Yahoo’s [YUI CSS Compressor PHP port](https://github.com/tubalmartin/YUI-CSS-compressor-PHP-port)
-T> * [CSS Minifier](https://cssminifier.com/) by Andrew Chilton
-T>
-T> For the Node.js ecosystem, some of the more popular packages for CSS compression include:
-T>
-T> * [clean-css](https://www.npmjs.com/package/clean-css)
-T> * [css-minify](https://www.npmjs.com/package/css-minify)
-T> * [CSSO](https://www.npmjs.com/package/csso)
-T> * [Minify](https://www.npmjs.com/package/minify)
-T> * [UglifyCSS](https://www.npmjs.com/package/uglifycss)
+A> For both character and code optimization there are several web-based tools and scripts, for example:
+A>
+A> * [minifier.org](https://www.minifier.org/) based on Matthias Mullie’s [Minify](https://github.com/matthiasmullie/minify)
+A> * [YUI CSS Compressor](https://web.archive.org/web/20210922145733/https://hell.meiert.org/aux/compress/css/gui/) based on Yahoo’s [YUI CSS Compressor PHP port](https://github.com/tubalmartin/YUI-CSS-compressor-PHP-port)
+A> * [CSS Minifier](https://cssminifier.com/) by Andrew Chilton
+A>
+A> For the Node.js ecosystem, some of the more popular packages for CSS compression include:
+A>
+A> * [clean-css](https://www.npmjs.com/package/clean-css)
+A> * [css-minify](https://www.npmjs.com/package/css-minify)
+A> * [CSSO](https://www.npmjs.com/package/csso)
+A> * [Minify](https://www.npmjs.com/package/minify)
+A> * [UglifyCSS](https://www.npmjs.com/package/uglifycss)
 
 ### File Normalization
 

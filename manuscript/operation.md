@@ -308,7 +308,7 @@ C> _Example: Can these styles lie?_
 
 As such, yes, inline CSS is good for performance, and as such, we should consider it a CSS optimization measure. But unless we deal with truly unique styling on truly unique single pages, a categorical _“no”_ to inline CSS. Our vision of web development discourages this: It asks to write the leanest possible HTML for maximum freedom of movement in terms of updates and maintenance. We don’t want to touch HTML for formatting updates—and inline CSS prevents that.
 
-I> With improvements to our content management, build, and deployment processes, HTML maintenance has become a lot easier and cheaper. Not only due to component-based development have we gotten to a point at which we can speak of [a new paradigm](https://meiert.com/blog/two-paradigms/) for web development, where the first paradigm, absolute separation of concerns, has been softened. That’s practically speaking a helpful and theoretically speaking a fascinating development. Personally, I still recommend following the first paradigm and to separate concerns (like structure, presentation, and behavior).
+A> With improvements to our content management, build, and deployment processes, HTML maintenance has become a lot easier and cheaper. Not only due to component-based development have we gotten to a point at which we can speak of [a new paradigm](https://meiert.com/blog/two-paradigms/) for web development, where the first paradigm, absolute separation of concerns, has been softened. That’s practically speaking a helpful and theoretically speaking a fascinating development. Personally, I still recommend following the first paradigm and to separate concerns (like structure, presentation, and behavior).
 
 ### Potentially Relevant: Declaration Prudence
 
@@ -346,15 +346,15 @@ Here are some actions that help keep unused CSS in check:
 
 The Unused CSS crawler has the most to offer, telling us with considerable certainty what’s used and what’s not. (It has become one of my favorite tools for CSS rule hygiene optimization.)
 
-I> Images have always been a matter of optimization on the Web. At first they hadn’t been recognized as something to optimize for and rather, like the infamous “spacer GIFs,” served the widespread deterioration of websites by being used endlessly to build entire layouts in conjunction with layout tables. But then our attention was on
-I>
-I> * what formats to use for quality and compression (“GIF or JPG?”);
-I> * how to compress images;
-I> * how to limit the number of images (and the number of HTTP requests, through sprites and such);
-I> * whether to use images (data URIs);
-I> * and again, what formats to use (“…or SVG? WebP?”).
-I>
-I> These topics, without the redundancy of the formats and compression questions, are exactly the ones we still focus on today. But although I’ve debated making image optimization a part of this book, it’s not _CSS_ optimization—it’s image optimization. And Addy Osmani has written [such a book](https://images.guide/).
+A> Images have always been a matter of optimization on the Web. At first they hadn’t been recognized as something to optimize for and rather, like the infamous “spacer GIFs,” served the widespread deterioration of websites by being used endlessly to build entire layouts in conjunction with layout tables. But then our attention was on
+A>
+A> * what formats to use for quality and compression (“GIF or JPG?”);
+A> * how to compress images;
+A> * how to limit the number of images (and the number of HTTP requests, through sprites and such);
+A> * whether to use images (data URIs);
+A> * and again, what formats to use (“…or SVG? WebP?”).
+A>
+A> These topics, without the redundancy of the formats and compression questions, are exactly the ones we still focus on today. But although I’ve debated making image optimization a part of this book, it’s not _CSS_ optimization—it’s image optimization. And Addy Osmani has written [such a book](https://images.guide/).
 
 ## Quality
 
@@ -406,11 +406,11 @@ One, reflecting the [Single Responsibility Principle](https://en.wikipedia.org/w
 
 Two is not to do anything, as we don’t have to do anything if we’re sorting selectors consistently (sorting will inherently lead to a modular order within our style sheets). This is especially true when we DRY our style sheets. As we’ll see, we can DRY individual CSS modules, but we can also DRY our style sheets entirely, something for which module separation is inconvenient. (This is another example of where our work requires prioritization and balance. We may opt for a different approach when our projects are particularly large.)
 
-T> Be cautious with [OOCSS](https://www.slideshare.net/stubbornella/object-oriented-css) (object-oriented CSS), [BEM](https://web.archive.org/web/20260823221801/http://getbem.com/) (Block Element Modifier), [Atomic CSS](https://acss.io/) [and [Tailwind](https://tailwindcss.com/)], and similar methods and solutions. Monitor closely how they help and how they hinder you.
-T>
-T> What they do is address some of the problems of _large-scale_ web development, while curbing freedom and flexibility affecting _all of_ web development. (In the case of utility CSS, it may lead everyone back to standardized beginner code.)
-T>
-T> When we’re asked to avoid the descendant selector (OOCSS), then great, no worries about inheritance—but also no elegance through contextual styling. When we shall avoid nested selectors (BEM), but “[in this case](https://web.archive.org/web/20260727152434/https://getbem.com/faq/#can-a-block-modifier-affect-elements-) they are reasonable,” then we are not better off than before. When we must memorize more than 40 new classes (Atomic CSS) only to write the most presentational markup (the opposite of separation of concerns), then we negate _all_ the advantages of CSS.
+A> Be cautious with [OOCSS](https://www.slideshare.net/stubbornella/object-oriented-css) (object-oriented CSS), [BEM](https://web.archive.org/web/20260823221801/http://getbem.com/) (Block Element Modifier), [Atomic CSS](https://acss.io/) [and [Tailwind](https://tailwindcss.com/)], and similar methods and solutions. Monitor closely how they help and how they hinder you.
+A>
+A> What they do is address some of the problems of _large-scale_ web development, while curbing freedom and flexibility affecting _all of_ web development. (In the case of utility CSS, it may lead everyone back to standardized beginner code.)
+A>
+A> When we’re asked to avoid the descendant selector (OOCSS), then great, no worries about inheritance—but also no elegance through contextual styling. When we shall avoid nested selectors (BEM), but “[in this case](https://web.archive.org/web/20260727152434/https://getbem.com/faq/#can-a-block-modifier-affect-elements-) they are reasonable,” then we are not better off than before. When we must memorize more than 40 new classes (Atomic CSS) only to write the most presentational markup (the opposite of separation of concerns), then we negate _all_ the advantages of CSS.
 
 ### Don’t Repeat Yourself
 
@@ -458,4 +458,4 @@ C> ⁂
 
 This concludes the section on operational optimization. What we’ve covered are all things we need to focus on while working on style sheets. Most of that couldn’t be automated (except controls that inform us when, say, our style sheet contained too much repetition, or if we were about to submit something invalid). But even if it could all be automated, I believe it makes sense for us to internalize and live what we’ve just discussed. Not only does that improve our code, but also us as professionals.
 
-I> That exception there in parentheses, about controls, looks innocent but hints at the future of professional development: automatic live feedback. A priority for modern editors of which some ([Visual Studio Code](https://code.visualstudio.com/), [WebStorm](https://www.jetbrains.com/webstorm/)) have begun to pick it up, this will mean to instantly, on editing, get notifications on unused code, inconsistencies, redundancies, validation issues, &c. The way still seems long at this point: We’ll need great UI and AI features to make it all work effectively, from easy ways to mark false positives to train the software false negatives. Still it’s what’s missing from the current way of development in which code is only evaluated once we checked it into a repository or deployed it to a staging or production environment.
+A> That exception there in parentheses, about controls, looks innocent but hints at the future of professional development: automatic live feedback. A priority for modern editors of which some ([Visual Studio Code](https://code.visualstudio.com/), [WebStorm](https://www.jetbrains.com/webstorm/)) have begun to pick it up, this will mean to instantly, on editing, get notifications on unused code, inconsistencies, redundancies, validation issues, &c. The way still seems long at this point: We’ll need great UI and AI features to make it all work effectively, from easy ways to mark false positives to train the software false negatives. Still it’s what’s missing from the current way of development in which code is only evaluated once we checked it into a repository or deployed it to a staging or production environment.
